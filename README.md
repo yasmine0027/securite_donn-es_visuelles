@@ -26,14 +26,13 @@ Télécharger le diagramme au format SVG
 
 Installation et utilisation
 
-1. Cloner le dépôt :bash
+1. Cloner le dépôt :
 git clone https://github.com/yasmine0027/securite_donn-es_visuelles.git
 cd securite_donn-es_visuelles
-2. Installer les dépendances :bash
+2. Installer les dépendances :
 pip install numpy opencv-python scipy matplotlib
 
-3. Lancer le projet :bash
-python main.py
+3. Lancer le projet :python main.py
    
 
 Technologies utilisées

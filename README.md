@@ -22,8 +22,7 @@ cd securite_donn-es_visuelles
 Utilisez le code avec précaution.
 2. Installer les dépendances :bash
 pip install numpy opencv-python scipy matplotlib
-Utilisez le code avec précaution.
-(Ajuste cette liste selon les bibliothèques importées dans tes fichiers).
+
 3. Lancer le projet :bash
 python main.py
 Utilisez le code avec précaution.

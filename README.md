@@ -29,13 +29,12 @@ Installation et utilisation
 1. Cloner le dépôt :bash
 git clone https://github.com/yasmine0027/securite_donn-es_visuelles.git
 cd securite_donn-es_visuelles
-Utilisez le code avec précaution.
 2. Installer les dépendances :bash
 pip install numpy opencv-python scipy matplotlib
 
 3. Lancer le projet :bash
 python main.py
-Utilisez le code avec précaution.
+   
 
 Technologies utilisées
 

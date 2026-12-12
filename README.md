@@ -11,6 +11,16 @@ Fonctionnalités principales
 
 Structure du projet
 
+```text
+├── main.py         # Point d'entrée principal et exécution du scénario complet
+├── watermark.py    # Algorithmes d'insertion et d'extraction du tatouage
+├── dct.py          # Implémentation de la Transformée en Cosinus Discrète (DCT / IDCT)
+├── QIM.py          # Tatouage par modulation d'index de quantification (QIM)
+├── attacks.py      # Simulation des attaques de traitement d'image
+├── utils.py        # Fonctions utilitaires et calcul des métriques d'évaluation
+└── image.tif       # Image de test utilisée pour les expérimentations
+```
+
 Afficher le code
 Télécharger le diagramme au format SVG
 
